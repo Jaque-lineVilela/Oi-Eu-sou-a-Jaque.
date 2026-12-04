@@ -7,8 +7,8 @@ Estudo **Análise e Desenvolvimento de Sistemas (ADS)** na Fatec Ourinhos e esto
 - **Arduino:** montagem e testes de circuitos (como sensores ultrassônicos e LEDs) e experimentos com IA;
 - **Ferramentas:** Git, GitHub e Tinkercad.
 
-#### O que já fiz / estou fazendo
-- **ConectaOng (Projeto Integrador):** desenvolvimento de uma plataforma com mapas interativos e filtros por categoria para conectar doadores a ONGs validadas.
+#### O que já fiz / estou fazendo:
+- **ConectaOng (Projeto Integrador):** desenvolvimento de uma plataforma com mapas interativos e filtros por categoria para conectar doadores a ONGs validadas;
 - **Minicurso Arduino & IA:** ministrei um minicurso prático de 4 horas durante a Semana de Tecnologia da Fatec Ourinhos.
 
 #### Onde me encontrar:
